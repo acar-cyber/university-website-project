@@ -1,0 +1,31 @@
+{
+  "products": [
+    { "id": 1001, "name": "Kız Bebek Elbise Pamuklu", "price": 179.90, "image": "images/product_placeholder_kiz.svg", "category": "Elbise", "gender": "Kız" },
+    { "id": 1002, "name": "Kız Bebek Tulum Çiçekli", "price": 149.90, "image": "images/product_placeholder_kiz.svg", "category": "Tulum", "gender": "Kız" },
+    { "id": 1003, "name": "Kız Bebek Hırka Düğmeli", "price": 129.90, "image": "images/product_placeholder_kiz.svg", "category": "Hırka", "gender": "Kız" },
+    { "id": 1004, "name": "Kız Bebek Tayt Desenli", "price": 89.90, "image": "images/product_placeholder_kiz.svg", "category": "Tayt", "gender": "Kız" },
+    { "id": 1005, "name": "Kız Bebek Body Kısa Kol", "price": 69.90, "image": "images/product_placeholder_kiz.svg", "category": "Body", "gender": "Kız" },
+    { "id": 1006, "name": "Kız Bebek Etek Katlı", "price": 99.90, "image": "images/product_placeholder_kiz.svg", "category": "Etek", "gender": "Kız" },
+    { "id": 1007, "name": "Kız Bebek Sweatshirt Kapüşonlu", "price": 159.90, "image": "images/product_placeholder_kiz.svg", "category": "Sweatshirt", "gender": "Kız" },
+    { "id": 1008, "name": "Kız Bebek Pijama Seti", "price": 119.90, "image": "images/product_placeholder_kiz.svg", "category": "Pijama", "gender": "Kız" },
+    { "id": 1009, "name": "Kız Bebek Mevsimlik Mont", "price": 229.90, "image": "images/product_placeholder_kiz.svg", "category": "Mont", "gender": "Kız" },
+    { "id": 1010, "name": "Kız Bebek Lisanslı Body", "price": 89.90, "image": "images/product_placeholder_kiz.svg", "category": "Body", "gender": "Kız" },
+    { "id": 1011, "name": "Kız Bebek Yeniyıl Kombini", "price": 199.90, "image": "images/product_placeholder_kiz.svg", "category": "Kombin", "gender": "Kız" },
+
+    { "id": 2001, "name": "Erkek Bebek Tulum Pamuklu", "price": 159.90, "image": "images/product_placeholder_erkek.svg", "category": "Tulum", "gender": "Erkek" },
+    { "id": 2002, "name": "Erkek Bebek Body Çizgili", "price": 79.90, "image": "images/product_placeholder_erkek.svg", "category": "Body", "gender": "Erkek" },
+    { "id": 2003, "name": "Erkek Bebek Pijama Ayıcık", "price": 129.90, "image": "images/product_placeholder_erkek.svg", "category": "Pijama", "gender": "Erkek" },
+    { "id": 2004, "name": "Erkek Bebek Sweatshirt Fermuarlı", "price": 149.90, "image": "images/product_placeholder_erkek.svg", "category": "Sweatshirt", "gender": "Erkek" },
+    { "id": 2005, "name": "Erkek Bebek Pantolon Rahat", "price": 99.90, "image": "images/product_placeholder_erkek.svg", "category": "Pantolon", "gender": "Erkek" },
+    { "id": 2006, "name": "Erkek Bebek Hırka Kapitone", "price": 139.90, "image": "images/product_placeholder_erkek.svg", "category": "Hırka", "gender": "Erkek" },
+    { "id": 2007, "name": "Erkek Bebek Şapka Takım", "price": 59.90, "image": "images/products/2007.webp", "category": "Aksesuar", "gender": "Erkek" },
+    { "id": 2008, "name": "Erkek Bebek Mont Kapüşonlu", "price": 249.90, "image": "images/product_placeholder_erkek.svg", "category": "Mont", "gender": "Erkek" },
+    { "id": 2009, "name": "Erkek Bebek Yeniyıl Kombini", "price": 189.90, "image": "images/products/2009.webp", "category": "Kombin", "gender": "Erkek" },
+    { "id": 2010, "name": "Erkek Bebek Lisanslı Tişört", "price": 89.90, "image": "images/product_placeholder_erkek.svg", "category": "Tişört", "gender": "Erkek" },
+    { "id": 2011, "name": "Erkek Bebek Mevsimlik Hırka", "price": 129.90, "image": "images/product_placeholder_erkek.svg", "category": "Hırka", "gender": "Erkek" },
+
+    { "id": 3001, "name": "Unisex Bebek Body 3'lü", "price": 99.90, "image": "images/product_placeholder_unisex.svg", "category": "Body", "gender": "Unisex" },
+    { "id": 3002, "name": "Unisex Bebek Pijama Seti", "price": 129.90, "image": "images/product_placeholder_unisex.svg", "category": "Pijama", "gender": "Unisex" },
+    { "id": 3003, "name": "Unisex Bebek Hırka Fermuarlı", "price": 139.90, "image": "images/product_placeholder_unisex.svg", "category": "Hırka", "gender": "Unisex" }
+  ]
+}
